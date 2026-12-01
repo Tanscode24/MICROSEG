@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below, and cite the BBBC039 dataset as requested by the Broad Bioimage Benchmark Collection."
+title: "MICROSEG: Computational Microscopy for Automated Cell-Nuclei Segmentation and Quantitative Image Analysis"
+abstract: "A reproducible Python framework for nuclei segmentation (Otsu, adaptive thresholding, marker-controlled watershed, optional pretrained Cellpose) and instance-level evaluation on the BBBC039 fluorescence microscopy dataset, including robustness experiments."
+type: software
+version: 1.0.0
+date-released: 2026-11-30
+license: MIT
+authors:
+  - family-names: Singh
+    given-names: Tanishka
+    affiliation: "Jaypee Institute of Information Technology (B.Tech student; independent project)"
+keywords:
+  - fluorescence microscopy
+  - nuclei segmentation
+  - watershed
+  - bioimage analysis
+  - BBBC039
+references:
+  - type: article
+    title: "Evaluation of Deep Learning Strategies for Nucleus Segmentation in Fluorescence Images"
+    authors:
+      - family-names: Caicedo
+        given-names: Juan C.
+    journal: "Cytometry Part A"
+    volume: 95
+    issue: 9
+    start: 952
+    end: 965
+    year: 2019
+    doi: 10.1002/cyto.a.23863
+  - type: article
+    title: "Annotated high-throughput microscopy image sets for validation"
+    authors:
+      - family-names: Ljosa
+        given-names: Vebjorn
+      - family-names: Sokolnicki
+        given-names: Katherine L.
+      - family-names: Carpenter
+        given-names: Anne E.
+    journal: "Nature Methods"
+    volume: 9
+    start: 637
+    year: 2012
+    doi: 10.1038/nmeth.2083

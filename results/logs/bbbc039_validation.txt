@@ -1,0 +1,19 @@
+Dataset validation: D:\MICROSEG\data\raw\BBBC039
+============================================================
+n_images                        : 200
+n_masks                         : 200
+n_pairs                         : 200
+splits                          : {'training': 100, 'validation': 50, 'test': 50}
+image_dtypes                    : ['uint16']
+image_shapes                    : ['(520, 696)']
+total_objects_rgb_code          : 23615
+total_objects_channel0          : 23615
+------------------------------------------------------------
+Errors   (0):
+  none
+Warnings (3):
+  - Mask with no objects: IXMtest_F13_s7_w13C1B1D8C-293E-454F-B0FD-6C2C3F9F5173
+  - Mask with no objects: IXMtest_L01_s2_w1E5038251-DBA3-44D0-BC37-E43E2FC8C174
+  - Mask with no objects: IXMtest_L10_s6_w12D12D64C-2639-4CA8-9BB4-99F92C9B7068
+------------------------------------------------------------
+RESULT: PASS

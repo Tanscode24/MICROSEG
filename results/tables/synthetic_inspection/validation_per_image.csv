@@ -1,0 +1,7 @@
+image_id,split,readable,image_shape,image_dtype,mask_shape,mask_dtype,image_min,image_max,n_objects_rgb_code,n_objects_channel0
+SYNTHETIC_000,training,True,"(256, 256)",uint16,"(256, 256, 3)",uint8,124,2942,22,19
+SYNTHETIC_001,training,True,"(256, 256)",uint16,"(256, 256, 3)",uint8,120,2905,25,22
+SYNTHETIC_002,training,True,"(256, 256)",uint16,"(256, 256, 3)",uint8,135,2858,28,25
+SYNTHETIC_003,test,True,"(256, 256)",uint16,"(256, 256, 3)",uint8,113,2893,31,25
+SYNTHETIC_004,test,True,"(256, 256)",uint16,"(256, 256, 3)",uint8,133,2939,34,27
+SYNTHETIC_005,test,True,"(256, 256)",uint16,"(256, 256, 3)",uint8,130,3045,37,30

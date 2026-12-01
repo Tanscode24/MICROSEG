@@ -1,0 +1,7 @@
+# Error examples (automatically selected)
+
+**example_merge.png**: image `IXMtest_D20_s3_w19D371AF3-0189-48A3-AF3B-D108DE6A017F` (rows 333–437, columns 10–110): a single watershed object contains 3 annotated nuclei (areas 398, 392, 400 px, i.e. 0.6, 0.59, 0.6× the median area in that image; each at least 100 % inside it), which Otsu + CC covers with 1 object(s). Panels: crop of the raw image (display contrast stretched), ground truth (white; target nucleus or nuclei in teal), and predictions of each method (amber).
+
+**example_split.png**: image `IXMtest_K01_s5_w1A3DE001A-72D6-4321-8B25-4300AB0207AC` (rows 0–49, columns 4–71): one annotated nucleus of 252 px (0.43× the median area in that image; eccentricity 0.79, solidity 0.96) is divided into 2 watershed objects. Panels: crop of the raw image (display contrast stretched), ground truth (white; target nucleus or nuclei in teal), and predictions of each method (amber).
+
+**example_missed_dim.png**: image `IXMtest_G01_s2_w1FBE52723-8BDF-4346-89BB-216A4A69ED1C` (rows 0–56, columns 605–692): an isolated nucleus (624 px, 1.03× the median area; 30 px from its nearest neighbour) whose background-corrected signal is 0.3× the median nucleus in that image is missed by Otsu and watershed, and is recovered by adaptive thresholding. Panels: crop of the raw image (display contrast stretched), ground truth (white; target nucleus or nuclei in teal), and predictions of each method (amber).

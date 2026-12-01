@@ -1,0 +1,40 @@
+{
+  "merge": {
+    "image_id": "IXMtest_D20_s3_w19D371AF3-0189-48A3-AF3B-D108DE6A017F",
+    "score": 1.03,
+    "n_gt": 3,
+    "area_vs_median": [
+      0.6,
+      0.59,
+      0.6
+    ],
+    "gt_areas": [
+      398,
+      392,
+      400
+    ],
+    "min_coverage": 1.0,
+    "otsu_objects": 1,
+    "description": "image `IXMtest_D20_s3_w19D371AF3-0189-48A3-AF3B-D108DE6A017F` (rows 333\u2013437, columns 10\u2013110): a single watershed object contains 3 annotated nuclei (areas 398, 392, 400 px, i.e. 0.6, 0.59, 0.6\u00d7 the median area in that image; each at least 100 % inside it), which Otsu + CC covers with 1 object(s)"
+  },
+  "split": {
+    "image_id": "IXMtest_K01_s5_w1A3DE001A-72D6-4321-8B25-4300AB0207AC",
+    "score": 0.49603174603174605,
+    "n_parts": 2,
+    "area": 252,
+    "area_vs_median": 0.43,
+    "eccentricity": 0.79,
+    "solidity": 0.96,
+    "description": "image `IXMtest_K01_s5_w1A3DE001A-72D6-4321-8B25-4300AB0207AC` (rows 0\u201349, columns 4\u201371): one annotated nucleus of 252 px (0.43\u00d7 the median area in that image; eccentricity 0.79, solidity 0.96) is divided into 2 watershed objects"
+  },
+  "missed_dim": {
+    "image_id": "IXMtest_G01_s2_w1FBE52723-8BDF-4346-89BB-216A4A69ED1C",
+    "score": -0.2992163536584353,
+    "relative_signal": 0.3,
+    "area": 624,
+    "area_vs_median": 1.03,
+    "gap_px": 30.0,
+    "found_by_adaptive": true,
+    "description": "image `IXMtest_G01_s2_w1FBE52723-8BDF-4346-89BB-216A4A69ED1C` (rows 0\u201356, columns 605\u2013692): an isolated nucleus (624 px, 1.03\u00d7 the median area; 30 px from its nearest neighbour) whose background-corrected signal is 0.3\u00d7 the median nucleus in that image is missed by Otsu and watershed, and is recovered by adaptive thresholding"
+  }
+}

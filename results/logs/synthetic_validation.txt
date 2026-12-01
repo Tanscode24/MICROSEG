@@ -1,0 +1,23 @@
+SYNTHETIC DATA (software test only)
+Dataset validation: /home/claude/MICROSEG/data/sample/synthetic
+============================================================
+n_images                        : 6
+n_masks                         : 6
+n_pairs                         : 6
+splits                          : {'training': 3, 'test': 3}
+image_dtypes                    : ['uint16']
+image_shapes                    : ['(256, 256)']
+total_objects_rgb_code          : 177
+total_objects_channel0          : 148
+------------------------------------------------------------
+Errors   (0):
+  none
+Warnings (6):
+  - Decoding disagreement SYNTHETIC_000: rgb_code=22, channel0=19
+  - Decoding disagreement SYNTHETIC_001: rgb_code=25, channel0=22
+  - Decoding disagreement SYNTHETIC_002: rgb_code=28, channel0=25
+  - Decoding disagreement SYNTHETIC_003: rgb_code=31, channel0=25
+  - Decoding disagreement SYNTHETIC_004: rgb_code=34, channel0=27
+  - Decoding disagreement SYNTHETIC_005: rgb_code=37, channel0=30
+------------------------------------------------------------
+RESULT: PASS

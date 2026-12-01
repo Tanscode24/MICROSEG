@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "microseg"
+version = "1.0.0"
+description = "Reproducible nuclei segmentation and quantitative evaluation for fluorescence microscopy (BBBC039)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Tanishka Singh" }]
+keywords = ["microscopy", "segmentation", "nuclei", "watershed", "bioimage analysis", "BBBC039"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Scientific/Engineering :: Image Processing",
+]
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "scikit-image>=0.22",
+    "tifffile>=2023.1.1",
+    "imageio>=2.31",
+    "matplotlib>=3.7",
+    "pandas>=2.0",
+    "PyYAML>=6.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4", "nbformat>=5.9", "nbclient>=0.8", "ipykernel>=6.25"]
+notebooks = ["jupyterlab>=4.0", "ipykernel>=6.25"]
+cellpose = ["cellpose>=3.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+filterwarnings = ["ignore::DeprecationWarning"]
